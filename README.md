@@ -2,7 +2,7 @@
 
 - Atualmente trabalho desenvolvendo em `flutter` e `angular`.
 - Conhecimento `flutter`, `typescript`.
-- Cursando pós-graduação em `segurança da informação`.
+- Pós-graduação em `segurança da informação`.
 - Redes sociais:
 
      [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/marciano-pereira-003a6619a?trk=public_profile_browsemap_profile-result-card_result-card_full-click)
